@@ -1,0 +1,276 @@
+{
+ "actifs": {
+  "btc": {
+   "V": -1.47102,
+   "attentes_historiques_couleur": {
+    "1 an": {
+     "médiane": 1.061599,
+     "p10": 0.386535,
+     "part_négative": 0.007853
+    },
+    "3 ans": {
+     "médiane": 1.257729,
+     "p10": 0.454455,
+     "part_négative": 0.0
+    }
+   },
+   "cher": null,
+   "cher_tendu": null,
+   "couleur": "green",
+   "date_données": "2026-12-01",
+   "fourchette_10a": [
+    null,
+    null
+   ],
+   "prix": 61290.890625,
+   "rdt_réel_attendu_10a": null,
+   "tendance_cassée": true
+  },
+  "ndx": {
+   "V": 97.798742,
+   "attentes_historiques_couleur": {
+    "1 an": {
+     "médiane": 0.168778,
+     "p10": 0.001692,
+     "part_négative": 0.096873
+    },
+    "3 ans": {
+     "médiane": 0.159656,
+     "p10": 0.023546,
+     "part_négative": 0.070596
+    }
+   },
+   "cher": true,
+   "cher_tendu": false,
+   "couleur": "orange",
+   "date_données": "2026-11-30",
+   "fourchette_10a": [
+    -0.054675,
+    0.067334
+   ],
+   "prix": 27065.429688,
+   "rdt_réel_attendu_10a": 0.007853,
+   "tendance_cassée": false
+  },
+  "sp500": {
+   "V": 97.798742,
+   "attentes_historiques_couleur": {
+    "1 an": {
+     "médiane": 0.107671,
+     "p10": -0.073088,
+     "part_négative": 0.169606
+    },
+    "3 ans": {
+     "médiane": 0.099825,
+     "p10": -0.035172,
+     "part_négative": 0.140686
+    }
+   },
+   "cher": true,
+   "cher_tendu": false,
+   "couleur": "orange",
+   "date_données": "2026-11-30",
+   "fourchette_10a": [
+    -0.054675,
+    0.067334
+   ],
+   "prix": 7344.72998,
+   "rdt_réel_attendu_10a": 0.007853,
+   "tendance_cassée": false
+  },
+  "world": {
+   "V": 97.798742,
+   "attentes_historiques_couleur": {
+    "1 an": {
+     "médiane": 0.100171,
+     "p10": -0.089314,
+     "part_négative": 0.258637
+    },
+    "3 ans": {
+     "médiane": 0.080601,
+     "p10": -0.042669,
+     "part_négative": 0.147266
+    }
+   },
+   "cher": true,
+   "cher_tendu": false,
+   "couleur": "orange",
+   "date_données": "2026-11-30",
+   "fourchette_10a": [
+    -0.054675,
+    0.067334
+   ],
+   "prix": 4704.600098,
+   "rdt_réel_attendu_10a": 0.007853,
+   "tendance_cassée": false
+  }
+ },
+ "actions": {
+  "prix": {
+   "000660.KS": 1260000.0,
+   "005930.KS": 193200.0,
+   "0700.HK": 350.0,
+   "2330.TW": 2280.0,
+   "2454.TW": 4160.0,
+   "6758.T": 4329.0,
+   "7203.T": 3443.0,
+   "8306.T": 3274.0,
+   "9984.T": 3235.0,
+   "9988.HK": 87.349998,
+   "AAPL": 354.0,
+   "ABBV": 291.100006,
+   "ABT": 106.230003,
+   "ADI": 350.869995,
+   "ALV.DE": 466.600006,
+   "AMAT": 331.630005,
+   "AMD": 427.779999,
+   "AMGN": 466.519989,
+   "AMZN": 258.73999,
+   "ANET": 182.130005,
+   "APH": 79.279999,
+   "ASML.AS": 1218.599976,
+   "AVGO": 324.299988,
+   "AXP": 315.850006,
+   "AZN.L": 13986.0,
+   "BAC": 48.639999,
+   "BHP.AX": 55.650002,
+   "BLK": 1163.800049,
+   "BRK-B": 574.119995,
+   "C": 117.120003,
+   "CAT": 572.280029,
+   "CBA.AX": 171.389999,
+   "COP": 138.479996,
+   "COST": 1079.72998,
+   "CRM": 193.559998,
+   "CRWD": 235.240005,
+   "CSCO": 98.129997,
+   "CVX": 211.990005,
+   "DE": 658.960022,
+   "DIS": 128.589996,
+   "GE": 331.700012,
+   "GEV": 776.26001,
+   "GILD": 175.059998,
+   "GOOGL": 295.160004,
+   "GS": 830.530029,
+   "HD": 355.290009,
+   "HSBA.L": 1270.400024,
+   "IBE.MC": 23.57,
+   "IBM": 245.240005,
+   "INTC": 59.200001,
+   "JNJ": 270.959991,
+   "JPM": 322.309998,
+   "KLAC": 145.970001,
+   "KO": 95.940002,
+   "LIN": 530.340027,
+   "LLY": 1394.319946,
+   "LRCX": 198.080002,
+   "MA": 663.77002,
+   "MCD": 278.420013,
+   "META": 633.469971,
+   "MRK": 142.160004,
+   "MS": 172.130005,
+   "MSFT": 487.200012,
+   "MSTR": 79.550003,
+   "MU": 690.460022,
+   "NEE": 85.0,
+   "NESN.SW": 85.949997,
+   "NFLX": 61.580002,
+   "NOVN.SW": 125.839996,
+   "NVDA": 152.550003,
+   "ORCL": 110.440002,
+   "PANW": 403.959991,
+   "PEP": 142.190002,
+   "PFE": 28.59,
+   "PG": 172.960007,
+   "PLTR": 168.389999,
+   "PM": 182.960007,
+   "QCOM": 170.729996,
+   "ROP.SW": 399.700012,
+   "RTX": 199.020004,
+   "RY.TO": 268.73999,
+   "SAN.MC": 10.954,
+   "SAP.DE": 190.399994,
+   "SCHW": 93.82,
+   "SHEL.L": 3718.0,
+   "SHOP": 136.860001,
+   "SIE.DE": 257.049988,
+   "T": 23.1,
+   "TD": 115.760002,
+   "TJX": 138.75,
+   "TMO": 687.900024,
+   "TSLA": 413.730011,
+   "TTE.PA": 79.949997,
+   "TXN": 284.440002,
+   "UNH": 355.130005,
+   "UNP": 299.059998,
+   "V": 428.75,
+   "VZ": 47.25,
+   "WELL": 245.350006,
+   "WFC": 81.389999,
+   "WMT": 130.029999,
+   "XOM": 161.5
+  },
+  "rouges": [],
+  "solides": [
+   "6758.T",
+   "AAPL",
+   "AMAT",
+   "APH",
+   "ASML.AS",
+   "AVGO",
+   "AXP",
+   "BHP.AX",
+   "BLK",
+   "BRK-B",
+   "CAT",
+   "COST",
+   "CSCO",
+   "CVX",
+   "GE",
+   "GILD",
+   "GS",
+   "HD",
+   "HSBA.L",
+   "JNJ",
+   "JPM",
+   "KLAC",
+   "KO",
+   "LIN",
+   "LRCX",
+   "MA",
+   "MRK",
+   "MS",
+   "NOVN.SW",
+   "PG",
+   "QCOM",
+   "RY.TO",
+   "SAP.DE",
+   "SCHW",
+   "SHEL.L",
+   "TD",
+   "TJX",
+   "UNH",
+   "UNP",
+   "V",
+   "WFC",
+   "XOM"
+  ],
+  "vertes": [
+   "MSTR",
+   "UNH"
+  ]
+ },
+ "date": "2026-12-01",
+ "hypothèses": [
+  "Indices : sur 3 ans, le rendement après un jour vert dépasse celui après un jour orange (1990-2026 : +1 à +3 points par an).",
+  "Nasdaq-100 : le drapeau « cher et tendu » (R1) est suivi d'un rendement à 3 ans inférieur à celui des autres jours (1990-2026 : −7,8 points par an contre les autres jours ; non retenu comme règle).",
+  "Bitcoin : le rendement à 3 ans après un jour vert dépasse celui après un jour rouge d'au moins 5 points par an.",
+  "Actions (indicatif) : à 1 et 3 ans, les sociétés vertes font mieux que les rouges, et les solides mieux que les non solides."
+ ],
+ "protocole": "research/v1_protocol.md",
+ "règles": "1.1",
+ "échéances": {
+  "1 an": "2027-12-01",
+  "3 ans": "2029-12-01"
+ }
+}
