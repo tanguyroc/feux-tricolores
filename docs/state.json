@@ -3,29 +3,29 @@
  "sp500": {
   "name": "S&P 500",
   "color": "orange",
-  "trend_broken": false,
+  "trend_broken": true,
   "falling_knife": false,
   "cher": true,
   "cher_tendu": false,
-  "date": "2026-11-30"
+  "date": "2026-12-01"
  },
  "ndx": {
   "name": "Nasdaq-100",
   "color": "orange",
-  "trend_broken": false,
+  "trend_broken": true,
   "falling_knife": false,
   "cher": true,
   "cher_tendu": false,
-  "date": "2026-11-30"
+  "date": "2026-12-01"
  },
  "world": {
   "name": "MSCI World (USD)",
   "color": "orange",
-  "trend_broken": false,
+  "trend_broken": true,
   "falling_knife": false,
   "cher": true,
   "cher_tendu": false,
-  "date": "2026-11-30"
+  "date": "2026-12-01"
  },
  "btc": {
   "name": "Bitcoin",
@@ -34,6 +34,6 @@
   "falling_knife": true,
   "cher": false,
   "cher_tendu": false,
-  "date": "2026-12-01"
+  "date": "2026-12-02"
  }
 }
