@@ -528,5 +528,10 @@
 "symbol": "TJX",
 "exchange": "NYQ",
 "us_symbol": "TJX"
+},
+"JP3788600009": {
+"symbol": "6501.T",
+"exchange": "JPX",
+"us_symbol": null
 }
 }

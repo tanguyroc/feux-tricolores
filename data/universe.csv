@@ -1,101 +1,101 @@
 isin,name,currency,weight,country,sector,industry,local_price,market_value_usd,company,symbol,us_symbol,exchange,cik,pea_eligible_approx,in_sp500,w_sp500,in_ndx,in_world,rank,as_of
-US0378331005,Apple Inc.,USD,5.234621,United States,Information Technology,Technology Hardware Storage & Peripherals,351.19,1230053100,apple,AAPL,AAPL,NMS,320193,False,True,8.014595,True,True,1,01-Dec-2026
-US67066G1040,NVIDIA Corporation,USD,3.664126,United States,Information Technology,Semiconductors & Semiconductor Equipment,156.67,861011650,nvidia,NVDA,NVDA,NMS,1045810,False,True,5.919235,True,True,2,01-Dec-2026
-US5949181045,Microsoft Corporation,USD,3.417466,United States,Information Technology,Software,475.46,803050500,microsoft,MSFT,MSFT,NMS,789019,False,True,5.520762,True,True,3,01-Dec-2026
-US0231351067,Amazon.com Inc.,USD,2.597115,United States,Consumer Discretionary,Broadline Retail,262.48,610280960,amazon com,AMZN,AMZN,NMS,1018724,False,True,4.028654,True,True,4,01-Dec-2026
-US02079K3059,Alphabet Inc. Class A,USD,1.800387,United States,Communication Services,Interactive Media & Services,299.975,423062530,alphabet,GOOGL,GOOGL,NMS,1652044,False,True,2.752764,True,True,5,01-Dec-2026
-TW0002330008,Taiwan Semiconductor Manufacturing Co. Ltd.,TWD,1.738107,Taiwan,Information Technology,Semiconductors & Semiconductor Equipment,2280,408427650,taiwan semiconductor manufacturing,2330.TW,,TAI,1046179,False,False,,False,False,6,01-Dec-2026
-US11135F1012,Broadcom Inc.,USD,1.580345,United States,Information Technology,Semiconductors & Semiconductor Equipment,341.86,371356030,broadcom,AVGO,AVGO,NMS,1730168,False,True,2.543475,True,True,7,01-Dec-2026
-US30303M1027,Meta Platforms Inc Class A,USD,1.456222,United States,Communication Services,Interactive Media & Services,647.97,342189060,meta platforms,META,META,NMS,1326801,False,True,2.234473,True,True,8,01-Dec-2026
-US88160R1014,Tesla Inc.,USD,1.239055,United States,Consumer Discretionary,Automobiles,424.46,291158340,tesla,TSLA,TSLA,NMS,1318605,False,True,1.87066,True,True,9,01-Dec-2026
-US5324571083,Eli Lilly and Company,USD,1.12169,United States,Health Care,Pharmaceuticals,1376.94,263579360,eli lilly and,LLY,LLY,NYQ,59478,False,True,1.722907,False,True,10,01-Dec-2026
-US46625H1005,JPMorgan Chase & Co.,USD,0.875399,United States,Financials,Banks,324.11,205704830,jpmorgan chase,JPM,JPM,NYQ,19617,False,True,1.347234,False,True,11,01-Dec-2026
-US5951121038,Micron Technology Inc.,USD,0.843899,United States,Information Technology,Semiconductors & Semiconductor Equipment,731.58,198302800,micron technology,MU,MU,NMS,723125,False,True,1.292047,True,True,12,01-Dec-2026
-US0846707026,Berkshire Hathaway Inc. Class B,USD,0.820658,United States,Financials,Financial Services,573.72,192841630,berkshire hathaway,BRK-B,BRK-B,NYQ,1067983,False,True,1.670897,False,True,13,01-Dec-2026
-US0079031078,Advanced Micro Devices Inc.,USD,0.771554,United States,Information Technology,Semiconductors & Semiconductor Equipment,463.7,181302990,advanced micro devices,AMD,AMD,NMS,2488,False,True,1.183693,True,True,14,01-Dec-2026
-US92826C8394,Visa Inc. Class A,USD,0.738931,United States,Financials,Financial Services,424.97,173637220,visa,V,V,NYQ,1403161,False,True,1.13242,False,True,15,01-Dec-2026
-KR7005930003,Samsung Electronics Co. Ltd.,KRW,0.699759,South Korea,Information Technology,Technology Hardware Storage & Peripherals,193200,164432340,samsung electronics,005930.KS,,KSC,,False,False,,False,False,16,01-Dec-2026
-US30233Q1085,Exxonmobil Holdings Corporation,USD,0.685851,United States,Energy,Oil Gas & Consumable Fuels,162.11,161164100,exxonmobil,XOM,XOM,NYQ,2115436,False,True,1.042329,False,True,17,01-Dec-2026
-US4781601046,Johnson & Johnson,USD,0.647668,United States,Health Care,Pharmaceuticals,265.81,152191650,johnson johnson,JNJ,JNJ,NYQ,200406,False,True,1.001516,False,True,18,01-Dec-2026
-US9311421039,Walmart Inc.,USD,0.568406,United States,Consumer Staples,Consumer Staples Distribution & Retail,127.35,133566340,walmart,WMT,WMT,NMS,104169,False,True,0.887291,True,True,19,01-Dec-2026
-KR7000660001,SK hynix Inc.,KRW,0.548377,South Korea,Information Technology,Semiconductors & Semiconductor Equipment,1260000,128859896,sk hynix,000660.KS,,KSC,2120882,False,False,,False,False,20,01-Dec-2026
-US57636Q1040,Mastercard Incorporated Class A,USD,0.544304,United States,Financials,Financial Services,661.42,127902750,mastercard,MA,MA,NYQ,1141391,False,True,0.836131,False,True,21,01-Dec-2026
-NL0010273215,ASML Holding NV,EUR,0.522356,Netherlands,Information Technology,Semiconductors & Semiconductor Equipment,1216.2,122745500,asml,ASML.AS,,AMS,937966,True,False,,False,True,22,01-Dec-2026
-US00287Y1091,AbbVie Inc.,USD,0.506856,United States,Health Care,Biotechnology,284.83,119103090,abbvie,ABBV,ABBV,NYQ,1551152,False,True,0.786866,False,True,23,01-Dec-2026
-US22160K1051,Costco Wholesale Corporation,USD,0.488147,United States,Consumer Staples,Consumer Staples Distribution & Retail,1077.06,114706890,costco wholesale,COST,COST,NMS,909832,False,True,0.747162,True,True,24,01-Dec-2026
-US7427181091,Procter & Gamble Company,USD,0.409447,United States,Consumer Staples,Household Products,172.02,96213540,procter gamble,PG,PG,NYQ,80424,False,True,0.625421,False,True,25,01-Dec-2026
-US17275R1023,Cisco Systems Inc.,USD,0.404976,United States,Information Technology,Communications Equipment,101.68,95163020,cisco systems,CSCO,CSCO,NMS,858877,False,True,0.626864,True,True,26,01-Dec-2026
-US1667641005,Chevron Corporation,USD,0.403313,United States,Energy,Oil Gas & Consumable Fuels,213.61,94772136,chevron,CVX,CVX,NYQ,93410,False,True,0.660177,False,True,27,01-Dec-2026
-US69608A1088,Palantir Technologies Inc. Class A,USD,0.400846,United States,Information Technology,Software,180.55,94192390,palantir technologies,PLTR,PLTR,NMS,1321655,False,True,0.649752,True,True,28,01-Dec-2026
-US1912161007,Coca-Cola Company,USD,0.36714,United States,Consumer Staples,Beverages,93.98,86272136,coca cola,KO,KO,NYQ,21344,False,True,0.569214,False,True,29,01-Dec-2026
-US4370761029,Home Depot Inc.,USD,0.362916,United States,Consumer Discretionary,Specialty Retail,355.28,85279630,home depot,HD,HD,NYQ,354950,False,True,0.553768,False,True,30,01-Dec-2026
-US3696043013,GE Aerospace,USD,0.358535,United States,Industrials,Aerospace & Defense,337.01,84250140,ge aerospace,GE,,NYSE,40545,False,True,0.546898,False,True,31,01-Dec-2026
-US58933Y1055,Merck & Co. Inc.,USD,0.353634,United States,Health Care,Pharmaceuticals,141.1,83098300,merck,MRK,MRK,NYQ,310158,False,True,0.544498,False,True,32,01-Dec-2026
-CH1499059983,Roche Holding Ltd,CHF,0.338287,Switzerland,Health Care,Pharmaceuticals,405.5,79492184,roche,ROP.SW,,EBS,,False,False,,False,True,33,01-Dec-2026
-US6974351057,Palo Alto Networks Inc.,USD,0.330169,United States,Information Technology,Software,397.57,77584590,palo alto networks,PANW,PANW,NMS,1327567,False,True,0.506757,True,True,34,01-Dec-2026
-US91324P1021,UnitedHealth Group Incorporated,USD,0.323839,United States,Health Care,Health Care Providers & Services,350.6,76097030,unitedhealth,UNH,UNH,NYQ,731766,False,True,0.492224,False,True,35,01-Dec-2026
-US0605051046,Bank of America Corp,USD,0.321854,United States,Financials,Banks,48.7,75630570,bank of america,BAC,BAC,NYQ,70858,False,True,0.495346,False,True,36,01-Dec-2026
-US4581401001,Intel Corporation,USD,0.294566,United States,Information Technology,Semiconductors & Semiconductor Equipment,62.54,69218456,intel,INTC,INTC,NMS,50863,False,True,0.485804,True,True,37,01-Dec-2026
-GB0005405286,HSBC Holdings Plc,GBP,0.292839,United Kingdom,Financials,Banks,12.794,68812450,hsbc,HSBA.L,,LSE,1089113,False,False,,False,True,38,01-Dec-2026
-GB00BP6MXD84,Shell Plc,GBP,0.291898,United Kingdom,Energy,Oil Gas & Consumable Fuels,37.38,68591490,shell,SHEL.L,,LSE,1306965,False,False,,False,True,39,01-Dec-2026
-US7181721090,Philip Morris International Inc.,USD,0.285463,United States,Consumer Staples,Tobacco,179.74,67079330,philip morris international,PM,PM,NYQ,1413329,False,True,0.438165,False,True,40,01-Dec-2026
-KYG875721634,Tencent Holdings Ltd,HKD,0.283157,China,Communication Services,Interactive Media & Services,350,66537376,tencent,0700.HK,,HKG,,False,False,,False,False,41,01-Dec-2026
-GB0009895292,AstraZeneca PLC,GBP,0.282436,United Kingdom,Health Care,Pharmaceuticals,141.06,66367896,astrazeneca,AZN.L,,LSE,901832,False,False,,False,True,42,01-Dec-2026
-US0382221051,Applied Materials Inc.,USD,0.279692,United States,Information Technology,Semiconductors & Semiconductor Equipment,345.56,65723092,applied materials,AMAT,AMAT,NMS,6951,False,True,0.428908,True,True,43,01-Dec-2026
-US75513E1010,RTX Corporation,USD,0.278762,United States,Industrials,Aerospace & Defense,200.21,65504708,rtx,RTX,RTX,NYQ,101829,False,True,0.422118,False,True,44,01-Dec-2026
-CH0012005267,Novartis AG,CHF,0.278075,Switzerland,Health Care,Pharmaceuticals,127.32,65343160,novartis,NOVN.SW,,EBS,1114448,False,False,,False,True,45,01-Dec-2026
-US1491231015,Caterpillar Inc.,USD,0.277753,United States,Industrials,Machinery,590.01,65267496,caterpillar,CAT,CAT,NYQ,18230,False,True,0.423978,False,True,46,01-Dec-2026
-US8825081040,Texas Instruments Incorporated,USD,0.272202,United States,Information Technology,Semiconductors & Semiconductor Equipment,295,63963080,texas instruments,TXN,TXN,NMS,97476,False,True,0.421457,True,True,47,01-Dec-2026
-CH0038863350,Nestle S.A.,CHF,0.268541,Switzerland,Consumer Staples,Food Products,86.52,63102900,nestle s a,NESN.SW,,EBS,,False,False,,False,True,48,01-Dec-2026
-US5128073062,Lam Research Corporation,USD,0.264142,United States,Information Technology,Semiconductors & Semiconductor Equipment,207.14,62069292,lam research,LRCX,LRCX,NMS,707549,False,True,0.404552,True,True,49,01-Dec-2026
-US64110L1061,Netflix Inc.,USD,0.259691,United States,Communication Services,Entertainment,61.02,61023356,netflix,NFLX,NFLX,NMS,1065280,False,True,0.397183,True,True,50,01-Dec-2026
-CA7800871021,Royal Bank of Canada,CAD,0.258,Canada,Financials,Banks,264.72,60625996,royal bank of canada,RY.TO,,TOR,1000275,False,False,,False,True,51,01-Dec-2026
-US38141G1040,Goldman Sachs Group Inc.,USD,0.25455,United States,Financials,Capital Markets,849.02,59815156,goldman sachs,GS,GS,NYQ,886982,False,True,0.384421,False,True,52,01-Dec-2026
-US0311621009,Amgen Inc.,USD,0.253852,United States,Health Care,Biotechnology,466.63,59651180,amgen,AMGN,AMGN,NMS,318154,False,True,0.394706,True,True,53,01-Dec-2026
-US8835561023,Thermo Fisher Scientific Inc.,USD,0.25314,United States,Health Care,Life Sciences Tools & Services,676.96,59483800,thermo fisher scientific,TMO,TMO,NYQ,97745,False,True,0.391271,False,True,54,01-Dec-2026
-US9497461015,Wells Fargo & Company,USD,0.251604,United States,Financials,Banks,81.49,59123030,wells fargo,WFC,WFC,NYQ,72971,False,True,0.385384,False,True,55,01-Dec-2026
-IE000S9YS762,Linde plc,USD,0.248591,United States,Materials,Chemicals,523.75,58414884,linde,LIN,LIN,NMS,1707925,False,True,0.37757,True,True,56,01-Dec-2026
-US4592001014,International Business Machines Corporation,USD,0.236836,United States,Information Technology,It Services,246.54,55652708,international business machines,IBM,IBM,NYQ,51143,False,True,0.363359,False,True,57,01-Dec-2026
-US22788C1053,CrowdStrike Holdings Inc. Class A,USD,0.236667,United States,Information Technology,Software,232.97,55612970,crowdstrike,CRWD,CRWD,NMS,1535527,False,True,0.370837,True,True,58,01-Dec-2026
-US2546871060,Walt Disney Company,USD,0.2328,United States,Communication Services,Entertainment,130.98,54704320,walt disney,DIS,DIS,NYQ,1744489,False,True,0.353477,False,True,59,01-Dec-2026
-JP3902900004,Mitsubishi UFJ Financial Group Inc.,JPY,0.224838,Japan,Financials,Banks,3274,52833404,mitsubishi ufj financial,8306.T,,JPX,67088,False,False,,False,True,60,01-Dec-2026
-US36828A1016,GE Vernova Inc.,USD,0.219236,United States,Industrials,Electrical Equipment,802.72,51516964,ge vernova,GEV,GEV,NYQ,1996810,False,True,0.334185,False,True,61,01-Dec-2026
-US3755581036,Gilead Sciences Inc.,USD,0.218907,United States,Health Care,Biotechnology,174.36,51439690,gilead sciences,GILD,GILD,NMS,882095,False,True,0.338072,True,True,62,01-Dec-2026
-US0404132054,Arista Networks Inc,USD,0.212024,United States,Information Technology,Communications Equipment,195.71,49822290,arista networks,ANET,ANET,NYQ,1596532,False,True,0.320493,False,True,63,01-Dec-2026
-JP3633400001,Toyota Motor Corp.,JPY,0.211533,Japan,Consumer Discretionary,Automobiles,3443,49706804,toyota motor,7203.T,,JPX,1094517,False,False,,False,True,64,01-Dec-2026
-US0320951017,Amphenol Corporation Class A,USD,0.210271,United States,Information Technology,Electronic Equipment Instruments & Components,83.81,49410268,amphenol,APH,APH,NYQ,820313,False,True,0.323027,False,True,65,01-Dec-2026
-DE0007236101,Siemens AG,EUR,0.209321,Germany,Industrials,Industrial Conglomerates,258.55,49187016,siemens,SIE.DE,,GER,,True,False,,False,True,66,01-Dec-2026
-DE0007164600,SAP SE,EUR,0.207646,Germany,Information Technology,Software,189.78,48793510,sap,SAP.DE,,GER,1000184,True,False,,False,True,67,01-Dec-2026
-US6174464486,Morgan Stanley,USD,0.207399,United States,Financials,Capital Markets,174.82,48735444,morgan stanley,MS,MS,NYQ,895421,False,True,0.326165,False,True,68,01-Dec-2026
-US1729674242,Citigroup Inc.,USD,0.206497,United States,Financials,Banks,119.09,48523460,citigroup,C,C,NYQ,831001,False,True,0.312229,False,True,69,01-Dec-2026
-US4824801009,KLA Corporation,USD,0.203292,United States,Information Technology,Semiconductors & Semiconductor Equipment,152.66,47770370,kla,KLAC,KLAC,NMS,319201,False,True,0.312026,True,True,70,01-Dec-2026
-US92343V1044,Verizon Communications Inc.,USD,0.201518,United States,Communication Services,Diversified Telecommunication Services,46.8,47353644,verizon communications,VZ,VZ,NYQ,732712,False,True,0.303892,False,True,71,01-Dec-2026
-US68389X1054,Oracle Corporation,USD,0.201493,United States,Information Technology,Software,109.23,47347600,oracle,ORCL,ORCL,NYQ,1341439,False,True,0.335313,False,True,72,01-Dec-2026
-DE0008404005,Allianz SE,EUR,0.198421,Germany,Financials,Insurance,465.6,46625812,allianz,ALV.DE,,GER,,True,False,,False,True,73,01-Dec-2026
-US5801351017,McDonald's Corporation,USD,0.196743,United States,Consumer Discretionary,Hotels Restaurants & Leisure,271.82,46231416,mcdonald s,MCD,MCD,NYQ,63908,False,True,0.30062,False,True,74,01-Dec-2026
-US7134481081,PepsiCo Inc.,USD,0.196367,United States,Consumer Staples,Beverages,141.28,46143036,pepsico,PEP,PEP,NMS,77476,False,True,0.301375,True,True,75,01-Dec-2026
-KYG017191142,Alibaba Group Holding Limited,HKD,0.196083,China,Consumer Discretionary,Broadline Retail,87.35,46076516,alibaba,9988.HK,,HKG,1577552,False,False,,False,False,76,01-Dec-2026
-AU000000CBA7,Commonwealth Bank of Australia,AUD,0.1951,Australia,Financials,Banks,171.39,45845440,commonwealth bank of australia,CBA.AX,,ASX,,False,False,,False,True,77,01-Dec-2026
-CA8911605092,Toronto-Dominion Bank,CAD,0.191772,Canada,Financials,Banks,164.57,45063460,toronto dominion bank,TD,TD,NYQ,947263,False,False,,False,True,78,01-Dec-2026
-TW0002454006,MediaTek Inc,TWD,0.185825,Taiwan,Information Technology,Semiconductors & Semiconductor Equipment,4160,43665930,mediatek,2454.TW,,TAI,,False,False,,False,False,79,01-Dec-2026
-US7475251036,QUALCOMM Incorporated,USD,0.184949,United States,Information Technology,Semiconductors & Semiconductor Equipment,170.67,43460092,qualcomm,QCOM,QCOM,NMS,804328,False,True,0.285162,True,True,80,01-Dec-2026
-US0028241000,Abbott Laboratories,USD,0.184201,United States,Health Care,Health Care Equipment & Supplies,104.85,43284280,abbott laboratories,ABT,ABT,NYQ,1800,False,True,0.283824,False,True,81,01-Dec-2026
-AU000000BHP4,BHP Group Ltd,AUD,0.183143,Australia,Materials,Metals & Mining,55.65,43035620,bhp,BHP.AX,,ASX,811809,False,False,,False,True,82,01-Dec-2026
-US0326541051,Analog Devices Inc.,USD,0.182252,United States,Information Technology,Semiconductors & Semiconductor Equipment,369.19,42826410,analog devices,ADI,ADI,NMS,6281,False,True,0.28106,True,True,83,01-Dec-2026
-US65339F1012,NextEra Energy Inc.,USD,0.181194,United States,Utilities,Electric Utilities,85.73,42577720,nextera energy,NEE,NEE,NYQ,753308,False,True,0.279478,False,True,84,01-Dec-2026
-FR0000120271,TotalEnergies SE,EUR,0.180157,France,Energy,Oil Gas & Consumable Fuels,80.47,42334116,totalenergies,TTE.PA,,PAR,879764,True,False,,False,True,85,01-Dec-2026
-US9078181081,Union Pacific Corporation,USD,0.177644,United States,Industrials,Ground Transportation,302.67,41743640,union pacific,UNP,UNP,NYQ,100885,False,True,0.280971,False,True,86,01-Dec-2026
-US20825C1045,ConocoPhillips,USD,0.1762,United States,Energy,Oil Gas & Consumable Fuels,140,41404300,conocophillips,COP,COP,NYQ,1163165,False,True,0.263106,False,True,87,01-Dec-2026
-US95040Q1040,Welltower Inc.,USD,0.174128,United States,Real Estate,Health Care Reits,241.99,40917364,welltower,WELL,WELL,NYQ,766704,False,True,0.272849,False,True,88,01-Dec-2026
-CA82509L1076,Shopify Inc. Class A,CAD,0.174109,Canada,Information Technology,It Services,201.29,40912976,shopify,SHOP,SHOP,NMS,1594805,False,False,,False,True,89,01-Dec-2026
-ES0113900J37,Banco Santander S.A.,EUR,0.174011,Spain,Financials,Banks,10.946,40889776,banco santander s a,SAN.MC,,MCE,891478,True,False,,False,True,90,01-Dec-2026
-US0258161092,American Express Company,USD,0.170773,United States,Financials,Consumer Finance,314.51,40128960,american express,AXP,AXP,NYQ,4962,False,True,0.259154,False,True,91,01-Dec-2026
-US09290D1019,BlackRock Inc.,USD,0.166943,United States,Financials,Capital Markets,1166.45,39228880,blackrock,BLK,BLK,NYQ,2012383,False,True,0.262785,False,True,92,01-Dec-2026
-US7170811035,Pfizer Inc.,USD,0.162539,United States,Health Care,Pharmaceuticals,28.27,38193984,pfizer,PFE,PFE,NYQ,78003,False,True,0.25181,False,True,93,01-Dec-2026
-JP3435000009,Sony Group Corporation,JPY,0.162438,Japan,Consumer Discretionary,Household Durables,4329,38170290,sony,6758.T,,JPX,313838,False,False,,False,True,94,01-Dec-2026
-US00206R1023,AT&T Inc,USD,0.162314,United States,Communication Services,Diversified Telecommunication Services,22.77,38141140,at t,T,T,NYQ,732717,False,True,0.243807,False,True,95,01-Dec-2026
-US2441991054,Deere & Company,USD,0.161967,United States,Industrials,Machinery,653.14,38059776,deere,DE,DE,NYQ,315189,False,True,0.256239,False,True,96,01-Dec-2026
-US79466L3024,Salesforce Inc.,USD,0.159165,United States,Information Technology,Software,194.49,37401204,salesforce,CRM,CRM,NYQ,1108524,False,True,0.249233,False,True,97,01-Dec-2026
-ES0144580Y14,Iberdrola SA,EUR,0.157607,Spain,Utilities,Electric Utilities,23.4,37035120,iberdrola,IBE.MC,,MCE,,True,False,,False,True,98,01-Dec-2026
-US8085131055,Charles Schwab Corp,USD,0.157355,United States,Financials,Capital Markets,93.5,36975884,charles schwab,SCHW,SCHW,NYQ,316709,False,True,0.237496,False,True,99,01-Dec-2026
-US8725401090,TJX Companies Inc,USD,0.154578,United States,Consumer Discretionary,Specialty Retail,136.33,36323492,tjx companies,TJX,TJX,NYQ,109198,False,True,0.235595,False,True,100,01-Dec-2026
+US0378331005,Apple Inc.,USD,5.224843,United States,Information Technology,Technology Hardware Storage & Peripherals,350.95,1229212500,apple,AAPL,AAPL,NMS,320193,False,True,8.011205,True,True,1,02-Dec-2026
+US67066G1040,NVIDIA Corporation,USD,3.544151,United States,Information Technology,Semiconductors & Semiconductor Equipment,151.72,833807940,nvidia,NVDA,NVDA,NMS,1045810,False,True,5.742874,True,True,2,02-Dec-2026
+US5949181045,Microsoft Corporation,USD,3.421169,United States,Information Technology,Software,476.54,804874600,microsoft,MSFT,MSFT,NMS,789019,False,True,5.534744,True,True,3,02-Dec-2026
+US0231351067,Amazon.com Inc.,USD,2.593938,United States,Consumer Discretionary,Broadline Retail,262.47,610257700,amazon com,AMZN,AMZN,NMS,1018724,False,True,4.02955,True,True,4,02-Dec-2026
+TW0002330008,Taiwan Semiconductor Manufacturing Co. Ltd.,TWD,1.755003,Taiwan,Information Technology,Semiconductors & Semiconductor Equipment,2310,412887330,taiwan semiconductor manufacturing,2330.TW,,TAI,1046179,False,False,,False,False,5,02-Dec-2026
+US02079K3059,Alphabet Inc. Class A,USD,1.748228,United States,Communication Services,Interactive Media & Services,291.63,411293380,alphabet,GOOGL,GOOGL,NMS,1652044,False,True,2.676882,True,True,6,02-Dec-2026
+US11135F1012,Broadcom Inc.,USD,1.571545,United States,Information Technology,Semiconductors & Semiconductor Equipment,340.36,369726600,broadcom,AVGO,AVGO,NMS,1730168,False,True,2.532974,True,True,7,02-Dec-2026
+US30303M1027,Meta Platforms Inc Class A,USD,1.450747,United States,Communication Services,Interactive Media & Services,646.3,341307170,meta platforms,META,META,NMS,1326801,False,True,2.229295,True,True,8,02-Dec-2026
+US88160R1014,Tesla Inc.,USD,1.237965,United States,Consumer Discretionary,Automobiles,424.59,291247520,tesla,TSLA,TSLA,NMS,1318605,False,True,1.87172,True,True,9,02-Dec-2026
+US5324571083,Eli Lilly and Company,USD,1.147707,United States,Health Care,Pharmaceuticals,1410.55,270013120,eli lilly and,LLY,LLY,NYQ,59478,False,True,1.765421,False,True,10,02-Dec-2026
+US46625H1005,JPMorgan Chase & Co.,USD,0.877032,United States,Financials,Banks,325.1,206333170,jpmorgan chase,JPM,JPM,NYQ,19617,False,True,1.351702,False,True,11,02-Dec-2026
+US5951121038,Micron Technology Inc.,USD,0.828992,United States,Information Technology,Semiconductors & Semiconductor Equipment,719.51,195031100,micron technology,MU,MU,NMS,723125,False,True,1.27106,True,True,12,02-Dec-2026
+US0846707026,Berkshire Hathaway Inc. Class B,USD,0.822885,United States,Financials,Financial Services,575.96,193594560,berkshire hathaway,BRK-B,BRK-B,NYQ,1067983,False,True,1.677858,False,True,13,02-Dec-2026
+US0079031078,Advanced Micro Devices Inc.,USD,0.760751,United States,Information Technology,Semiconductors & Semiconductor Equipment,457.75,178976590,advanced micro devices,AMD,AMD,NMS,2488,False,True,1.168809,True,True,14,02-Dec-2026
+US92826C8394,Visa Inc. Class A,USD,0.752193,United States,Financials,Financial Services,433.11,176963120,visa,V,V,NYQ,1403161,False,True,1.154411,False,True,15,02-Dec-2026
+KR7005930003,Samsung Electronics Co. Ltd.,KRW,0.706797,South Korea,Information Technology,Technology Hardware Storage & Peripherals,195500,166283220,samsung electronics,005930.KS,,KSC,,False,False,,False,False,16,02-Dec-2026
+US30233Q1085,Exxonmobil Holdings Corporation,USD,0.689052,United States,Energy,Oil Gas & Consumable Fuels,163.06,162108540,exxonmobil,XOM,XOM,NYQ,2115436,False,True,1.048711,False,True,17,02-Dec-2026
+US4781601046,Johnson & Johnson,USD,0.651086,United States,Health Care,Pharmaceuticals,267.53,153176450,johnson johnson,JNJ,JNJ,NYQ,200406,False,True,1.00826,False,True,18,02-Dec-2026
+US9311421039,Walmart Inc.,USD,0.564567,United States,Consumer Staples,Consumer Staples Distribution & Retail,126.64,132821680,walmart,WMT,WMT,NMS,104169,False,True,0.882574,True,True,19,02-Dec-2026
+KR7000660001,SK hynix Inc.,KRW,0.560843,South Korea,Information Technology,Semiconductors & Semiconductor Equipment,1291000,131945630,sk hynix,000660.KS,,KSC,2120882,False,False,,False,False,20,02-Dec-2026
+US57636Q1040,Mastercard Incorporated Class A,USD,0.552511,United States,Financials,Financial Services,672.19,129985416,mastercard,MA,MA,NYQ,1141391,False,True,0.849967,False,True,21,02-Dec-2026
+NL0010273215,ASML Holding NV,EUR,0.517119,Netherlands,Information Technology,Semiconductors & Semiconductor Equipment,1207.6,121659000,asml,ASML.AS,,AMS,937966,True,False,,False,True,22,02-Dec-2026
+US00287Y1091,AbbVie Inc.,USD,0.50869,United States,Health Care,Biotechnology,286.2,119675960,abbvie,ABBV,ABBV,NYQ,1551152,False,True,0.790857,False,True,23,02-Dec-2026
+US22160K1051,Costco Wholesale Corporation,USD,0.493558,United States,Consumer Staples,Consumer Staples Distribution & Retail,1090.29,116115890,costco wholesale,COST,COST,NMS,909832,False,True,0.756536,True,True,24,02-Dec-2026
+US7427181091,Procter & Gamble Company,USD,0.41443,United States,Consumer Staples,Household Products,174.32,97499970,procter gamble,PG,PG,NYQ,80424,False,True,0.633948,False,True,25,02-Dec-2026
+US69608A1088,Palantir Technologies Inc. Class A,USD,0.407666,United States,Information Technology,Software,183.84,95908776,palantir technologies,PLTR,PLTR,NMS,1321655,False,True,0.661764,True,True,26,02-Dec-2026
+US1667641005,Chevron Corporation,USD,0.40672,United States,Energy,Oil Gas & Consumable Fuels,215.67,95686100,chevron,CVX,CVX,NYQ,93410,False,True,0.666717,False,True,27,02-Dec-2026
+US17275R1023,Cisco Systems Inc.,USD,0.403541,United States,Information Technology,Communications Equipment,101.44,94938410,cisco systems,CSCO,CSCO,NMS,858877,False,True,0.625547,True,True,28,02-Dec-2026
+US1912161007,Coca-Cola Company,USD,0.369046,United States,Consumer Staples,Beverages,94.58,86822930,coca cola,KO,KO,NYQ,21344,False,True,0.572997,False,True,29,02-Dec-2026
+US4370761029,Home Depot Inc.,USD,0.363558,United States,Consumer Discretionary,Specialty Retail,356.33,85531670,home depot,HD,HD,NYQ,354950,False,True,0.551917,False,True,30,02-Dec-2026
+US3696043013,GE Aerospace,USD,0.359332,United States,Industrials,Aerospace & Defense,338.16,84537630,ge aerospace,GE,,NYSE,40545,False,True,0.548907,False,True,31,02-Dec-2026
+US58933Y1055,Merck & Co. Inc.,USD,0.35727,United States,Health Care,Pharmaceuticals,142.72,84052376,merck,MRK,MRK,NYQ,310158,False,True,0.550893,False,True,32,02-Dec-2026
+CH1499059983,Roche Holding Ltd,CHF,0.341423,Switzerland,Health Care,Pharmaceuticals,411.1,80324180,roche,ROP.SW,,EBS,,False,False,,False,True,33,02-Dec-2026
+US6974351057,Palo Alto Networks Inc.,USD,0.335593,United States,Information Technology,Software,404.58,78952580,palo alto networks,PANW,PANW,NMS,1327567,False,True,0.515827,True,True,34,02-Dec-2026
+US91324P1021,UnitedHealth Group Incorporated,USD,0.331435,United States,Health Care,Health Care Providers & Services,359.25,77974500,unitedhealth,UNH,UNH,NYQ,731766,False,True,0.504499,False,True,35,02-Dec-2026
+US0605051046,Bank of America Corp,USD,0.320152,United States,Financials,Banks,48.5,75319970,bank of america,BAC,BAC,NYQ,70858,False,True,0.49344,False,True,36,02-Dec-2026
+GB00BP6MXD84,Shell Plc,GBP,0.297361,United Kingdom,Energy,Oil Gas & Consumable Fuels,38.135,69958100,shell,SHEL.L,,LSE,1306965,False,False,,False,True,37,02-Dec-2026
+GB0005405286,HSBC Holdings Plc,GBP,0.295521,United Kingdom,Financials,Banks,12.93,69525230,hsbc,HSBA.L,,LSE,1089113,False,False,,False,True,38,02-Dec-2026
+US7181721090,Philip Morris International Inc.,USD,0.294341,United States,Consumer Staples,Tobacco,185.55,69247630,philip morris international,PM,PM,NYQ,1413329,False,True,0.452446,False,True,39,02-Dec-2026
+GB0009895292,AstraZeneca PLC,GBP,0.287783,United Kingdom,Health Care,Pharmaceuticals,143.94,67704730,astrazeneca,AZN.L,,LSE,901832,False,False,,False,True,40,02-Dec-2026
+US4581401001,Intel Corporation,USD,0.28462,United States,Information Technology,Semiconductors & Semiconductor Equipment,60.5,66960612,intel,INTC,INTC,NMS,50863,False,True,0.47008,True,True,41,02-Dec-2026
+CH0012005267,Novartis AG,CHF,0.284352,Switzerland,Health Care,Pharmaceuticals,130.78,66897516,novartis,NOVN.SW,,EBS,1114448,False,False,,False,True,42,02-Dec-2026
+US75513E1010,RTX Corporation,USD,0.283369,United States,Industrials,Aerospace & Defense,203.76,66666196,rtx,RTX,RTX,NYQ,101829,False,True,0.429714,False,True,43,02-Dec-2026
+KYG875721634,Tencent Holdings Ltd,HKD,0.278811,China,Communication Services,Interactive Media & Services,345,65593948,tencent,0700.HK,,HKG,,False,False,,False,False,44,02-Dec-2026
+US1491231015,Caterpillar Inc.,USD,0.275613,United States,Industrials,Machinery,586.16,64841604,caterpillar,CAT,CAT,NYQ,18230,False,True,0.421322,False,True,45,02-Dec-2026
+CH0038863350,Nestle S.A.,CHF,0.270552,Switzerland,Consumer Staples,Food Products,87.56,63650784,nestle s a,NESN.SW,,EBS,,False,False,,False,True,46,02-Dec-2026
+US0382221051,Applied Materials Inc.,USD,0.267775,United States,Information Technology,Semiconductors & Semiconductor Equipment,331.23,62997628,applied materials,AMAT,AMAT,NMS,6951,False,True,0.41123,True,True,47,02-Dec-2026
+US8825081040,Texas Instruments Incorporated,USD,0.262524,United States,Information Technology,Semiconductors & Semiconductor Equipment,284.85,61762316,texas instruments,TXN,TXN,NMS,97476,False,True,0.407062,True,True,48,02-Dec-2026
+US8835561023,Thermo Fisher Scientific Inc.,USD,0.262379,United States,Health Care,Life Sciences Tools & Services,702.5,61727972,thermo fisher scientific,TMO,TMO,NYQ,97745,False,True,0.40614,False,True,49,02-Dec-2026
+US0311621009,Amgen Inc.,USD,0.26212,United States,Health Care,Biotechnology,482.4,61667120,amgen,AMGN,AMGN,NMS,318154,False,True,0.408151,True,True,50,02-Dec-2026
+CA7800871021,Royal Bank of Canada,CAD,0.261464,Canada,Financials,Banks,268.14,61512844,royal bank of canada,RY.TO,,TOR,1000275,False,False,,False,True,51,02-Dec-2026
+US64110L1061,Netflix Inc.,USD,0.255898,United States,Communication Services,Entertainment,60.2,60203310,netflix,NFLX,NFLX,NMS,1065280,False,True,0.391948,True,True,52,02-Dec-2026
+US38141G1040,Goldman Sachs Group Inc.,USD,0.253628,United States,Financials,Capital Markets,846.95,59669320,goldman sachs,GS,GS,NYQ,886982,False,True,0.385855,False,True,53,02-Dec-2026
+US5128073062,Lam Research Corporation,USD,0.253602,United States,Information Technology,Semiconductors & Semiconductor Equipment,199.11,59663110,lam research,LRCX,LRCX,NMS,707549,False,True,0.389591,True,True,54,02-Dec-2026
+US9497461015,Wells Fargo & Company,USD,0.252447,United States,Financials,Banks,81.86,59391476,wells fargo,WFC,WFC,NYQ,72971,False,True,0.387234,False,True,55,02-Dec-2026
+IE000S9YS762,Linde plc,USD,0.248016,United States,Materials,Chemicals,523.16,58349080,linde,LIN,LIN,NMS,1707925,False,True,0.376089,True,True,56,02-Dec-2026
+US22788C1053,CrowdStrike Holdings Inc. Class A,USD,0.242758,United States,Information Technology,Software,239.25,57112084,crowdstrike,CRWD,CRWD,NMS,1535527,False,True,0.380933,True,True,57,02-Dec-2026
+US4592001014,International Business Machines Corporation,USD,0.242427,United States,Information Technology,It Services,252.66,57034204,international business machines,IBM,IBM,NYQ,51143,False,True,0.372475,False,True,58,02-Dec-2026
+US2546871060,Walt Disney Company,USD,0.233181,United States,Communication Services,Entertainment,131.35,54858852,walt disney,DIS,DIS,NYQ,1744489,False,True,0.354567,False,True,59,02-Dec-2026
+JP3902900004,Mitsubishi UFJ Financial Group Inc.,JPY,0.225239,Japan,Financials,Banks,3295,52990444,mitsubishi ufj financial,8306.T,,JPX,67088,False,False,,False,True,60,02-Dec-2026
+US36828A1016,GE Vernova Inc.,USD,0.223493,United States,Industrials,Electrical Equipment,819.28,52579750,ge vernova,GEV,GEV,NYQ,1996810,False,True,0.341169,False,True,61,02-Dec-2026
+US3755581036,Gilead Sciences Inc.,USD,0.218459,United States,Health Care,Biotechnology,174.21,51395436,gilead sciences,GILD,GILD,NMS,882095,False,True,0.337869,True,True,62,02-Dec-2026
+US0404132054,Arista Networks Inc,USD,0.215203,United States,Information Technology,Communications Equipment,198.88,50629280,arista networks,ANET,ANET,NYQ,1596532,False,True,0.325769,False,True,63,02-Dec-2026
+DE0007236101,Siemens AG,EUR,0.210635,Germany,Industrials,Industrial Conglomerates,260.95,49554584,siemens,SIE.DE,,GER,,True,False,,False,True,64,02-Dec-2026
+JP3633400001,Toyota Motor Corp.,JPY,0.20848,Japan,Consumer Discretionary,Automobiles,3409,49047628,toyota motor,7203.T,,JPX,1094517,False,False,,False,True,65,02-Dec-2026
+US6174464486,Morgan Stanley,USD,0.207117,United States,Financials,Capital Markets,174.79,48727084,morgan stanley,MS,MS,NYQ,895421,False,True,0.326194,False,True,66,02-Dec-2026
+US1729674242,Citigroup Inc.,USD,0.20639,United States,Financials,Banks,119.17,48556056,citigroup,C,C,NYQ,831001,False,True,0.312521,False,True,67,02-Dec-2026
+DE0007164600,SAP SE,EUR,0.206264,Germany,Information Technology,Software,189.08,48526370,sap,SAP.DE,,GER,1000184,True,False,,False,True,68,02-Dec-2026
+US92343V1044,Verizon Communications Inc.,USD,0.205666,United States,Communication Services,Diversified Telecommunication Services,47.82,48385710,verizon communications,VZ,VZ,NYQ,732712,False,True,0.310596,False,True,69,02-Dec-2026
+US0320951017,Amphenol Corporation Class A,USD,0.205135,United States,Information Technology,Electronic Equipment Instruments & Components,81.86,48260644,amphenol,APH,APH,NYQ,820313,False,True,0.315593,False,True,70,02-Dec-2026
+US5801351017,McDonald's Corporation,USD,0.201411,United States,Consumer Discretionary,Hotels Restaurants & Leisure,278.6,47384570,mcdonald s,MCD,MCD,NYQ,63908,False,True,0.308199,False,True,71,02-Dec-2026
+DE0008404005,Allianz SE,EUR,0.1997,Germany,Financials,Insurance,470,46982036,allianz,ALV.DE,,GER,,True,False,,False,True,72,02-Dec-2026
+US68389X1054,Oracle Corporation,USD,0.197495,United States,Information Technology,Software,107.19,46463330,oracle,ORCL,ORCL,NYQ,1341439,False,True,0.329137,False,True,73,02-Dec-2026
+AU000000CBA7,Commonwealth Bank of Australia,AUD,0.196746,Australia,Financials,Banks,172.95,46287124,commonwealth bank of australia,CBA.AX,,ASX,,False,False,,False,True,74,02-Dec-2026
+US7134481081,PepsiCo Inc.,USD,0.196259,United States,Consumer Staples,Beverages,141.37,46172430,pepsico,PEP,PEP,NMS,77476,False,True,0.301646,True,True,75,02-Dec-2026
+US4824801009,KLA Corporation,USD,0.195469,United States,Information Technology,Semiconductors & Semiconductor Equipment,146.96,45986724,kla,KLAC,KLAC,NMS,319201,False,True,0.300454,True,True,76,02-Dec-2026
+CA8911605092,Toronto-Dominion Bank,CAD,0.194655,Canada,Financials,Banks,166.96,45795030,toronto dominion bank,TD,TD,NYQ,947263,False,False,,False,True,77,02-Dec-2026
+KYG017191142,Alibaba Group Holding Limited,HKD,0.194415,China,Consumer Discretionary,Broadline Retail,86.7,45738600,alibaba,9988.HK,,HKG,1577552,False,False,,False,False,78,02-Dec-2026
+US0028241000,Abbott Laboratories,USD,0.186141,United States,Health Care,Health Care Equipment & Supplies,106.08,43792052,abbott laboratories,ABT,ABT,NYQ,1800,False,True,0.287229,False,True,79,02-Dec-2026
+AU000000BHP4,BHP Group Ltd,AUD,0.185061,Australia,Materials,Metals & Mining,56.27,43538030,bhp,BHP.AX,,ASX,811809,False,False,,False,True,80,02-Dec-2026
+US65339F1012,NextEra Energy Inc.,USD,0.184652,United States,Utilities,Electric Utilities,87.47,43441890,nextera energy,NEE,NEE,NYQ,753308,False,True,0.285225,False,True,81,02-Dec-2026
+FR0000120271,TotalEnergies SE,EUR,0.183594,France,Energy,Oil Gas & Consumable Fuels,82.25,43192960,totalenergies,TTE.PA,,PAR,879764,True,False,,False,True,82,02-Dec-2026
+US7475251036,QUALCOMM Incorporated,USD,0.180324,United States,Information Technology,Semiconductors & Semiconductor Equipment,166.6,42423692,qualcomm,QCOM,QCOM,NMS,804328,False,True,0.276897,True,True,83,02-Dec-2026
+US9078181081,Union Pacific Corporation,USD,0.177944,United States,Industrials,Ground Transportation,303.54,41863628,union pacific,UNP,UNP,NYQ,100885,False,True,0.281852,False,True,84,02-Dec-2026
+US20825C1045,ConocoPhillips,USD,0.176846,United States,Energy,Oil Gas & Consumable Fuels,140.68,41605410,conocophillips,COP,COP,NYQ,1163165,False,True,0.264453,False,True,85,02-Dec-2026
+US95040Q1040,Welltower Inc.,USD,0.176258,United States,Real Estate,Health Care Reits,245.24,41466896,welltower,WELL,WELL,NYQ,766704,False,True,0.276585,False,True,86,02-Dec-2026
+CA82509L1076,Shopify Inc. Class A,CAD,0.175668,Canada,Information Technology,It Services,202.99,41328116,shopify,SHOP,SHOP,NMS,1594805,False,False,,False,True,87,02-Dec-2026
+TW0002454006,MediaTek Inc,TWD,0.174733,Taiwan,Information Technology,Semiconductors & Semiconductor Equipment,3925,41108184,mediatek,2454.TW,,TAI,,False,False,,False,False,88,02-Dec-2026
+ES0113900J37,Banco Santander S.A.,EUR,0.174444,Spain,Financials,Banks,11.006,41040188,banco santander s a,SAN.MC,,MCE,891478,True,False,,False,True,89,02-Dec-2026
+US0258161092,American Express Company,USD,0.173781,United States,Financials,Consumer Finance,320.43,40884304,american express,AXP,AXP,NYQ,4962,False,True,0.2641,False,True,90,02-Dec-2026
+US0326541051,Analog Devices Inc.,USD,0.173447,United States,Information Technology,Semiconductors & Semiconductor Equipment,351.77,40805670,analog devices,ADI,ADI,NMS,6281,False,True,0.267868,True,True,91,02-Dec-2026
+US09290D1019,BlackRock Inc.,USD,0.166911,United States,Financials,Capital Markets,1167.61,39267892,blackrock,BLK,BLK,NYQ,2012383,False,True,0.263114,False,True,92,02-Dec-2026
+US7170811035,Pfizer Inc.,USD,0.164298,United States,Health Care,Pharmaceuticals,28.61,38653340,pfizer,PFE,PFE,NYQ,78003,False,True,0.254905,False,True,93,02-Dec-2026
+US00206R1023,AT&T Inc,USD,0.164115,United States,Communication Services,Diversified Telecommunication Services,23.05,38610156,at t,T,T,NYQ,732717,False,True,0.24687,False,True,94,02-Dec-2026
+JP3435000009,Sony Group Corporation,JPY,0.160943,Japan,Consumer Discretionary,Household Durables,4309,37864010,sony,6758.T,,JPX,313838,False,False,,False,True,95,02-Dec-2026
+US2441991054,Deere & Company,USD,0.159886,United States,Industrials,Machinery,645.51,37615160,deere,DE,DE,NYQ,315189,False,True,0.253312,False,True,96,02-Dec-2026
+ES0144580Y14,Iberdrola SA,EUR,0.158481,Spain,Utilities,Electric Utilities,23.6,37284684,iberdrola,IBE.MC,,MCE,,True,False,,False,True,97,02-Dec-2026
+US79466L3024,Salesforce Inc.,USD,0.157243,United States,Information Technology,Software,192.37,36993520,salesforce,CRM,CRM,NYQ,1108524,False,True,0.246581,False,True,98,02-Dec-2026
+JP3788600009,Hitachi Ltd.,JPY,0.156899,Japan,Industrials,Industrial Conglomerates,5545,36912650,hitachi,6501.T,,JPX,47710,False,False,,False,True,99,02-Dec-2026
+US8085131055,Charles Schwab Corp,USD,0.155252,United States,Financials,Capital Markets,92.36,36525056,charles schwab,SCHW,SCHW,NYQ,316709,False,True,0.234662,False,True,100,02-Dec-2026
