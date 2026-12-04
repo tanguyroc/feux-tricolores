@@ -1461,3 +1461,5 @@ date_calcul,date_données,ticker,règles,couleur,couleur_confirmée,V,V_cross,so
 2026-12-03,2026-12-03,SCHW,1.1,orange,orange,32.123016,66.666667,True,90.529999,USD
 2026-12-03,2026-12-03,MSTR,1.1,green,green,,,,70.959999,
 2026-12-03,2026-12-03,9984.T,1.1,none,none,,,,3409.0,
+2026-12-04,2026-12-03,TJX,1.1,orange,orange,41.321551,24.285714,True,137.529999,USD
+2026-12-04,2026-12-03,ACN,1.1,green,green,7.599206,14.285714,True,249.699997,USD
