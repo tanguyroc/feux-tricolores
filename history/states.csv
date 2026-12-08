@@ -57,3 +57,6 @@ date_calcul,date_données,actif,règles,couleur,couleur_confirmée,cher,cher_ten
 2026-12-05,2026-12-04,sp500,1.1,orange,orange,True,False,True,97.741567,0.008034,7297.069824,,
 2026-12-05,2026-12-04,ndx,1.1,orange,orange,True,False,True,97.741567,0.008034,26895.386719,,
 2026-12-05,2026-12-04,world,1.1,orange,orange,True,False,True,97.741567,0.008034,4704.100098,,
+2026-12-08,2026-12-07,sp500,1.1,orange,orange,True,False,True,97.57004,0.008702,7222.540039,,
+2026-12-08,2026-12-07,ndx,1.1,orange,orange,True,False,True,97.57004,0.008702,26454.179688,,
+2026-12-08,2026-12-07,world,1.1,orange,orange,True,False,True,97.57004,0.008702,4663.899902,,
