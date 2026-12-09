@@ -2,7 +2,7 @@
  "publication": [
   {
    "contrôle": "sp500 : données de moins de 5 jours",
-   "observé": "2026-12-07 (1 j)",
+   "observé": "2026-12-08 (1 j)",
    "ok": true,
    "bloquant": true
   },
@@ -14,7 +14,7 @@
   },
   {
    "contrôle": "ndx : données de moins de 5 jours",
-   "observé": "2026-12-07 (1 j)",
+   "observé": "2026-12-08 (1 j)",
    "ok": true,
    "bloquant": true
   },
@@ -26,7 +26,7 @@
   },
   {
    "contrôle": "world : données de moins de 5 jours",
-   "observé": "2026-12-07 (1 j)",
+   "observé": "2026-12-08 (1 j)",
    "ok": true,
    "bloquant": true
   },
@@ -38,7 +38,7 @@
   },
   {
    "contrôle": "btc : données de moins de 4 jours",
-   "observé": "2026-12-08 (0 j)",
+   "observé": "2026-12-09 (0 j)",
    "ok": true,
    "bloquant": true
   },
@@ -50,19 +50,19 @@
   },
   {
    "contrôle": "VIX (FRED) : moins de 7 jours",
-   "observé": "2026-12-04 (4 j)",
+   "observé": "2026-12-07 (2 j)",
    "ok": true,
    "bloquant": true
   },
   {
    "contrôle": "écart de crédit Baa (FRED) : moins de 7 jours",
-   "observé": "2026-12-04 (4 j)",
+   "observé": "2026-12-07 (2 j)",
    "ok": true,
    "bloquant": true
   },
   {
    "contrôle": "dernier mois de Shiller : moins de 75 jours",
-   "observé": "2026-12-31 (-23 j)",
+   "observé": "2026-12-31 (-22 j)",
    "ok": true,
    "bloquant": true
   },
@@ -89,21 +89,21 @@
   {
    "témoin": "Indices : rouge si et seulement si V ≥ 98 (rouge extrême, v1.1)",
    "attendu": "rouge ⇔ V ≥ 98",
-   "observé": "orange (V 97.6), orange (V 97.6), orange (V 97.6)",
+   "observé": "orange (V 97.7), orange (V 97.7), orange (V 97.7)",
    "ok": true,
    "critique": true
   },
   {
    "témoin": "S&P 500 : un CAPE au-dessus de 30 est « cher » (V ≥ 80) contre l'histoire depuis 1881",
    "attendu": "cher si CAPE > 30",
-   "observé": "CAPE 38.2, V 98, cher True",
+   "observé": "CAPE 38.4, V 98, cher True",
    "ok": true,
    "critique": true
   },
   {
    "témoin": "Rendement réel attendu à 10 ans dans une plage plausible",
    "attendu": "entre −10 % et +15 %/an",
-   "observé": "+0.9 %/an",
+   "observé": "+0.8 %/an",
    "ok": true,
    "critique": false
   },
@@ -230,82 +230,82 @@
  "fraîcheur": [
   {
    "source": "S&P 500, Nasdaq-100 (Yahoo Finance)",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "âge": 1,
    "rythme": "chaque séance, clôture"
   },
   {
    "source": "MSCI World (Yahoo Finance)",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "âge": 1,
    "rythme": "chaque séance, clôture"
   },
   {
    "source": "VIX (FRED, complété par Yahoo pour les derniers jours)",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "âge": 1,
    "rythme": "chaque séance"
   },
   {
    "source": "Écart de crédit Baa − 10 ans (FRED)",
-   "date": "2026-12-04",
-   "âge": 4,
+   "date": "2026-12-07",
+   "âge": 2,
    "rythme": "chaque séance, publié le lendemain"
   },
   {
    "source": "CAPE de Shiller : dernier mois de prix",
    "date": "2026-12-31",
-   "âge": -23,
+   "âge": -22,
    "rythme": "mensuel"
   },
   {
    "source": "CAPE de Shiller : derniers bénéfices",
    "date": "2026-09-30",
-   "âge": 69,
+   "âge": 70,
    "rythme": "trimestriel, environ 3 mois de décalage"
   },
   {
    "source": "Dette sur marge (FINRA)",
    "date": "2026-10-31",
-   "âge": 38,
+   "âge": 39,
    "rythme": "mensuel, environ 3 semaines de décalage"
   },
   {
    "source": "Allocation des ménages en actions (Fed Z.1)",
    "date": "2026-06-30",
-   "âge": 161,
+   "âge": 162,
    "rythme": "trimestriel, environ 10 semaines de décalage"
   },
   {
    "source": "Bitcoin : prix (Coin Metrics, complété par Yahoo)",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "âge": 0,
    "rythme": "quotidien"
   },
   {
    "source": "Bitcoin : MVRV (Coin Metrics)",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "âge": 1,
    "rythme": "quotidien, 1 à 2 jours de décalage"
   },
   {
    "source": "Actions du Top 100 : cours (Yahoo Finance)",
-   "date": "2026-12-04",
-   "âge": 4,
+   "date": "2026-12-07",
+   "âge": 2,
    "rythme": "chaque séance (la plus ancienne)"
   },
   {
    "source": "Actions : comptes SEC les plus anciens (6501.T)",
    "date": "2011-03-31",
-   "âge": 5731,
+   "âge": 5732,
    "rythme": "trimestriel (10-Q) ou annuel (20-F, 40-F)"
   },
   {
    "source": "Zones, secteurs et thèmes : cours des 36 ETF (le plus ancien)",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "âge": 1,
    "rythme": "chaque séance"
   }
  ],
- "date": "2026-12-08"
+ "date": "2026-12-09"
 }
