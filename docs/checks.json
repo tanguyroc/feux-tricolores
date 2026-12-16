@@ -2,7 +2,7 @@
  "publication": [
   {
    "contrôle": "sp500 : données de moins de 5 jours",
-   "observé": "2026-12-14 (1 j)",
+   "observé": "2026-12-14 (2 j)",
    "ok": true,
    "bloquant": true
   },
@@ -14,7 +14,7 @@
   },
   {
    "contrôle": "ndx : données de moins de 5 jours",
-   "observé": "2026-12-14 (1 j)",
+   "observé": "2026-12-14 (2 j)",
    "ok": true,
    "bloquant": true
   },
@@ -26,7 +26,7 @@
   },
   {
    "contrôle": "world : données de moins de 5 jours",
-   "observé": "2026-12-14 (1 j)",
+   "observé": "2026-12-14 (2 j)",
    "ok": true,
    "bloquant": true
   },
@@ -38,7 +38,7 @@
   },
   {
    "contrôle": "btc : données de moins de 4 jours",
-   "observé": "2026-12-15 (0 j)",
+   "observé": "2026-12-16 (0 j)",
    "ok": true,
    "bloquant": true
   },
@@ -50,19 +50,19 @@
   },
   {
    "contrôle": "VIX (FRED) : moins de 7 jours",
-   "observé": "2026-12-14 (1 j)",
+   "observé": "2026-12-14 (2 j)",
    "ok": true,
    "bloquant": true
   },
   {
    "contrôle": "écart de crédit Baa (FRED) : moins de 7 jours",
-   "observé": "2026-12-11 (4 j)",
+   "observé": "2026-12-14 (2 j)",
    "ok": true,
    "bloquant": true
   },
   {
    "contrôle": "dernier mois de Shiller : moins de 75 jours",
-   "observé": "2026-12-31 (-16 j)",
+   "observé": "2026-12-31 (-15 j)",
    "ok": true,
    "bloquant": true
   },
@@ -110,7 +110,7 @@
   {
    "témoin": "Bitcoin : la couleur brute suit la règle B1 (niveaux) ; sans MVRV ou sans moyenne 200 semaines, pas de feu",
    "attendu": "green",
-   "observé": "green (MVRV 0.90, prix/MM200s 0.65)",
+   "observé": "green (MVRV 0.87, prix/MM200s 0.64)",
    "ok": true,
    "critique": true
   },
@@ -231,81 +231,81 @@
   {
    "source": "S&P 500, Nasdaq-100 (Yahoo Finance)",
    "date": "2026-12-14",
-   "âge": 1,
+   "âge": 2,
    "rythme": "chaque séance, clôture"
   },
   {
    "source": "MSCI World (Yahoo Finance)",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "âge": 1,
    "rythme": "chaque séance, clôture"
   },
   {
    "source": "VIX (FRED, complété par Yahoo pour les derniers jours)",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "âge": 1,
    "rythme": "chaque séance"
   },
   {
    "source": "Écart de crédit Baa − 10 ans (FRED)",
-   "date": "2026-12-11",
-   "âge": 4,
+   "date": "2026-12-14",
+   "âge": 2,
    "rythme": "chaque séance, publié le lendemain"
   },
   {
    "source": "CAPE de Shiller : dernier mois de prix",
    "date": "2026-12-31",
-   "âge": -16,
+   "âge": -15,
    "rythme": "mensuel"
   },
   {
    "source": "CAPE de Shiller : derniers bénéfices",
    "date": "2026-09-30",
-   "âge": 76,
+   "âge": 77,
    "rythme": "trimestriel, environ 3 mois de décalage"
   },
   {
    "source": "Dette sur marge (FINRA)",
    "date": "2026-11-30",
-   "âge": 15,
+   "âge": 16,
    "rythme": "mensuel, environ 3 semaines de décalage"
   },
   {
    "source": "Allocation des ménages en actions (Fed Z.1)",
    "date": "2026-09-30",
-   "âge": 76,
+   "âge": 77,
    "rythme": "trimestriel, environ 10 semaines de décalage"
   },
   {
    "source": "Bitcoin : prix (Coin Metrics, complété par Yahoo)",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "âge": 0,
    "rythme": "quotidien"
   },
   {
    "source": "Bitcoin : MVRV (Coin Metrics)",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "âge": 1,
    "rythme": "quotidien, 1 à 2 jours de décalage"
   },
   {
    "source": "Actions du Top 100 : cours (Yahoo Finance)",
    "date": "2026-12-14",
-   "âge": 1,
+   "âge": 2,
    "rythme": "chaque séance (la plus ancienne)"
   },
   {
    "source": "Actions : comptes SEC les plus anciens (6501.T)",
    "date": "2011-03-31",
-   "âge": 5738,
+   "âge": 5739,
    "rythme": "trimestriel (10-Q) ou annuel (20-F, 40-F)"
   },
   {
    "source": "Zones, secteurs et thèmes : cours des 36 ETF (le plus ancien)",
-   "date": "2026-12-15",
-   "âge": 0,
+   "date": "2026-12-14",
+   "âge": 2,
    "rythme": "chaque séance"
   }
  ],
- "date": "2026-12-15"
+ "date": "2026-12-16"
 }
