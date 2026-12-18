@@ -533,5 +533,10 @@
 "symbol": "6501.T",
 "exchange": "JPX",
 "us_symbol": null
+},
+"US2358511028": {
+"symbol": "DHR",
+"exchange": "NYQ",
+"us_symbol": "DHR"
 }
 }

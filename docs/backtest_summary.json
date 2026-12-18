@@ -1,21 +1,21 @@
 {
  "sp500": {
   "share": {
-   "green": 0.0772,
-   "orange": 0.7039,
-   "red": 0.2189
+   "green": 0.0771,
+   "orange": 0.704,
+   "red": 0.2188
   },
   "checks": {
    "écart_3ans_vert_moins_orange": {
-    "valeur": 0.022929456391536096,
+    "valeur": 0.02290863478042393,
     "note": "information : le vert a-t-il été suivi de meilleurs rendements que l'orange ?"
    },
    "écart_3ans_orange_moins_rouge": {
-    "valeur": 0.02151361375237415,
+    "valeur": 0.021534435363486315,
     "note": "information (v1.1, règle de jugement, échantillon vu) : le rouge extrême a-t-il été suivi de rendements plus faibles que l'orange ?"
    },
    "part_rouge": {
-    "valeur": 0.2189,
+    "valeur": 0.2188,
     "seuil": 0.25,
     "ok": true
    },
@@ -23,10 +23,10 @@
    "baisse24m_p90": {
     "green": 0.294018146416582,
     "orange": 0.3295618690989979,
-    "red": 0.35194010351879396
+    "red": 0.3508819857177895
    },
    "épisodes_verts": 4,
-   "changements_par_an": 3.6820102290415835
+   "changements_par_an": 3.6801007556675063
   },
   "key_dates": [
    {
@@ -113,11 +113,11 @@
    {
     "horizon": "1 an",
     "couleur": "red",
-    "n_jours": 1813,
-    "médiane_annualisée": 0.1560404429403064,
-    "moyenne_annualisée": 0.11148964231400527,
-    "p10_annualisé": -0.16234539704728412,
-    "part_négative": 0.2746828461114175
+    "n_jours": 1818,
+    "médiane_annualisée": 0.15437047299391926,
+    "moyenne_annualisée": 0.11125410860448093,
+    "p10_annualisé": -0.16221403609793028,
+    "part_négative": 0.2739273927392739
    },
    {
     "horizon": "3 ans",
@@ -131,11 +131,11 @@
    {
     "horizon": "3 ans",
     "couleur": "orange",
-    "n_jours": 6194,
-    "médiane_annualisée": 0.09986522666423014,
-    "moyenne_annualisée": 0.10079048876702923,
-    "p10_annualisé": -0.0347177825470274,
-    "part_négative": 0.14045850823377462
+    "n_jours": 6199,
+    "médiane_annualisée": 0.09988604827534231,
+    "moyenne_annualisée": 0.10083320724019496,
+    "p10_annualisé": -0.03469435227495765,
+    "part_négative": 0.1403452169704791
    },
    {
     "horizon": "3 ans",
@@ -167,11 +167,11 @@
    {
     "horizon": "5 ans",
     "couleur": "red",
-    "n_jours": 1601,
-    "médiane_annualisée": -0.008045527749586445,
-    "moyenne_annualisée": 0.05077006265227002,
-    "p10_annualisé": -0.03892420504662897,
-    "part_négative": 0.5434103685196752
+    "n_jours": 1606,
+    "médiane_annualisée": -0.007945190520566525,
+    "moyenne_annualisée": 0.05088949772698226,
+    "p10_annualisé": -0.03890049233850512,
+    "part_négative": 0.5417185554171855
    }
   ],
   "dd24": [
@@ -191,30 +191,30 @@
    },
    {
     "couleur": "red",
-    "n_jours": 1657,
-    "drawdown_24m_médian": 0.10001409115490711,
-    "drawdown_24m_p90": 0.35194010351879396,
-    "part_drawdown_>20%": 0.2739891369945685
+    "n_jours": 1662,
+    "drawdown_24m_médian": 0.10076765873378785,
+    "drawdown_24m_p90": 0.3508819857177895,
+    "part_drawdown_>20%": 0.273164861612515
    }
   ]
  },
  "ndx": {
   "share": {
-   "green": 0.1146,
-   "orange": 0.6665,
-   "red": 0.2189
+   "green": 0.1145,
+   "orange": 0.6667,
+   "red": 0.2188
   },
   "checks": {
    "écart_3ans_vert_moins_orange": {
-    "valeur": 0.01687717337840855,
+    "valeur": 0.016792052592291773,
     "note": "information : le vert a-t-il été suivi de meilleurs rendements que l'orange ?"
    },
    "écart_3ans_orange_moins_rouge": {
-    "valeur": 0.05395832643964393,
+    "valeur": 0.05404344722576071,
     "note": "information (v1.1, règle de jugement, échantillon vu) : le rouge extrême a-t-il été suivi de rendements plus faibles que l'orange ?"
    },
    "part_rouge": {
-    "valeur": 0.2189,
+    "valeur": 0.2188,
     "seuil": 0.25,
     "ok": true
    },
@@ -222,10 +222,10 @@
    "baisse24m_p90": {
     "green": 0.5002639332284295,
     "orange": 0.22906645018194108,
-    "red": 0.7087816146858839
+    "red": 0.7084336560762772
    },
    "épisodes_verts": 8,
-   "changements_par_an": 4.656659995552591
+   "changements_par_an": 4.654245073344199
   },
   "key_dates": [
    {
@@ -312,11 +312,11 @@
    {
     "horizon": "1 an",
     "couleur": "red",
-    "n_jours": 1813,
-    "médiane_annualisée": 0.26414833001904503,
-    "moyenne_annualisée": 0.24232253667224368,
-    "p10_annualisé": -0.4547668893360195,
-    "part_négative": 0.2774407060121346
+    "n_jours": 1818,
+    "médiane_annualisée": 0.2632387240220968,
+    "moyenne_annualisée": 0.24176057741732482,
+    "p10_annualisé": -0.45341005663000455,
+    "part_négative": 0.27667766776677666
    },
    {
     "horizon": "3 ans",
@@ -330,11 +330,11 @@
    {
     "horizon": "3 ans",
     "couleur": "orange",
-    "n_jours": 5846,
-    "médiane_annualisée": 0.15977991194931773,
-    "moyenne_annualisée": 0.17015829348203582,
-    "p10_annualisé": 0.023564051009965947,
-    "part_négative": 0.07047553882996921
+    "n_jours": 5851,
+    "médiane_annualisée": 0.1598650327354345,
+    "moyenne_annualisée": 0.17016531383582345,
+    "p10_annualisé": 0.02356450960424361,
+    "part_négative": 0.07041531362160315
    },
    {
     "horizon": "3 ans",
@@ -366,11 +366,11 @@
    {
     "horizon": "5 ans",
     "couleur": "red",
-    "n_jours": 1601,
-    "médiane_annualisée": -0.0018935638531122345,
-    "moyenne_annualisée": 0.1006084196895114,
-    "p10_annualisé": -0.15234505928021025,
-    "part_négative": 0.5040599625234229
+    "n_jours": 1606,
+    "médiane_annualisée": -0.00118997986452829,
+    "moyenne_annualisée": 0.10061791486935046,
+    "p10_annualisé": -0.152336603584468,
+    "part_négative": 0.5024906600249066
    }
   ],
   "dd24": [
@@ -390,30 +390,30 @@
    },
    {
     "couleur": "red",
-    "n_jours": 1657,
-    "drawdown_24m_médian": 0.1471325483733198,
-    "drawdown_24m_p90": 0.7087816146858839,
-    "part_drawdown_>20%": 0.42063971031985514
+    "n_jours": 1662,
+    "drawdown_24m_médian": 0.14773115131194903,
+    "drawdown_24m_p90": 0.7084336560762772,
+    "part_drawdown_>20%": 0.4223826714801444
    }
   ]
  },
  "world": {
   "share": {
    "green": 0.0946,
-   "orange": 0.6867,
-   "red": 0.2187
+   "orange": 0.6869,
+   "red": 0.2186
   },
   "checks": {
    "écart_3ans_vert_moins_orange": {
-    "valeur": 0.02757332300187043,
+    "valeur": 0.02755753869779598,
     "note": "information : le vert a-t-il été suivi de meilleurs rendements que l'orange ?"
    },
    "écart_3ans_orange_moins_rouge": {
-    "valeur": 0.02915590256141143,
+    "valeur": 0.02917168686548588,
     "note": "information (v1.1, règle de jugement, échantillon vu) : le rouge extrême a-t-il été suivi de rendements plus faibles que l'orange ?"
    },
    "part_rouge": {
-    "valeur": 0.2187,
+    "valeur": 0.2186,
     "seuil": 0.25,
     "ok": true
    },
@@ -424,7 +424,7 @@
     "red": 0.38955849132200293
    },
    "épisodes_verts": 5,
-   "changements_par_an": 3.7903046475428064
+   "changements_par_an": 3.7886196932651703
   },
   "key_dates": [
    {
@@ -511,11 +511,11 @@
    {
     "horizon": "1 an",
     "couleur": "red",
-    "n_jours": 1831,
-    "médiane_annualisée": 0.11804033767994015,
-    "moyenne_annualisée": 0.06178505270020973,
-    "p10_annualisé": -0.19710988322694123,
-    "part_négative": 0.292190060076461
+    "n_jours": 1835,
+    "médiane_annualisée": 0.11797592714608429,
+    "moyenne_annualisée": 0.06168954467529608,
+    "p10_annualisé": -0.19706909898026947,
+    "part_négative": 0.29155313351498635
    },
    {
     "horizon": "3 ans",
@@ -529,11 +529,11 @@
    {
     "horizon": "3 ans",
     "couleur": "orange",
-    "n_jours": 6101,
-    "médiane_annualisée": 0.08063401218833666,
-    "moyenne_annualisée": 0.07610458305872325,
-    "p10_annualisé": -0.04264267035631297,
-    "part_négative": 0.14702507785608918
+    "n_jours": 6105,
+    "médiane_annualisée": 0.08064979649241111,
+    "moyenne_annualisée": 0.07614626132362057,
+    "p10_annualisé": -0.042531535699783074,
+    "part_négative": 0.14692874692874694
    },
    {
     "horizon": "3 ans",
@@ -565,11 +565,11 @@
    {
     "horizon": "5 ans",
     "couleur": "red",
-    "n_jours": 1618,
-    "médiane_annualisée": -0.01370914611467755,
-    "moyenne_annualisée": 0.024731605504407783,
-    "p10_annualisé": -0.041978806092999865,
-    "part_négative": 0.5519159456118665
+    "n_jours": 1622,
+    "médiane_annualisée": -0.01331585357483156,
+    "moyenne_annualisée": 0.024861823444156217,
+    "p10_annualisé": -0.04197365402436826,
+    "part_négative": 0.5505548705302096
    }
   ],
   "dd24": [
@@ -589,18 +589,18 @@
    },
    {
     "couleur": "red",
-    "n_jours": 1676,
-    "drawdown_24m_médian": 0.11977908101250101,
+    "n_jours": 1680,
+    "drawdown_24m_médian": 0.12152082052894897,
     "drawdown_24m_p90": 0.38955849132200293,
-    "part_drawdown_>20%": 0.3192124105011933
+    "part_drawdown_>20%": 0.31845238095238093
    }
   ]
  },
  "btc": {
   "share": {
-   "green": 0.1779,
-   "orange": 0.7785,
-   "red": 0.0436
+   "green": 0.1792,
+   "orange": 0.7773,
+   "red": 0.0435
   },
   "checks": {
    "a_écart_3ans_vert_moins_rouge": {
@@ -609,7 +609,7 @@
     "ok": true
    },
    "b_part_rouge": {
-    "valeur": 0.0436,
+    "valeur": 0.0435,
     "seuil": 0.3,
     "ok": true
    },
@@ -618,7 +618,7 @@
     "seuil": 2,
     "ok": true
    },
-   "changements_par_an": 7.3988782400348505
+   "changements_par_an": 7.387614180078295
   },
   "key_dates": [
    {
@@ -696,11 +696,11 @@
    {
     "horizon": "1 an",
     "couleur": "orange",
-    "n_jours": 3263,
-    "médiane_annualisée": 0.5064717134545345,
-    "moyenne_annualisée": 1.4626405478564815,
-    "p10_annualisé": -0.5172164519633757,
-    "part_négative": 0.36561446521605884
+    "n_jours": 3270,
+    "médiane_annualisée": 0.5007529461630749,
+    "moyenne_annualisée": 1.458481866146185,
+    "p10_annualisé": -0.5168815538847449,
+    "part_négative": 0.3669724770642202
    },
    {
     "horizon": "1 an",
@@ -723,11 +723,11 @@
    {
     "horizon": "3 ans",
     "couleur": "orange",
-    "n_jours": 2533,
-    "médiane_annualisée": 0.5274548254332019,
-    "moyenne_annualisée": 0.8147794994673918,
-    "p10_annualisé": 0.21577534911689544,
-    "part_négative": 0.00039478878799842083
+    "n_jours": 2540,
+    "médiane_annualisée": 0.5233546752308182,
+    "moyenne_annualisée": 0.8134117902975746,
+    "p10_annualisé": 0.21397380329142002,
+    "part_négative": 0.0003937007874015748
    },
    {
     "horizon": "3 ans",
@@ -750,11 +750,11 @@
    {
     "horizon": "5 ans",
     "couleur": "orange",
-    "n_jours": 2123,
-    "médiane_annualisée": 0.6052575527614663,
-    "moyenne_annualisée": 0.9063858190533389,
-    "p10_annualisé": 0.13429547805439812,
-    "part_négative": 0.0037682524729156855
+    "n_jours": 2130,
+    "médiane_annualisée": 0.6044864419983733,
+    "moyenne_annualisée": 0.9051791955963548,
+    "p10_annualisé": 0.1277013861379599,
+    "part_négative": 0.006572769953051643
    },
    {
     "horizon": "5 ans",
@@ -776,10 +776,10 @@
    },
    {
     "couleur": "orange",
-    "n_jours": 2898,
-    "drawdown_24m_médian": 0.23471181428168209,
-    "drawdown_24m_p90": 0.6644623003897595,
-    "part_drawdown_>20%": 0.5355417529330573
+    "n_jours": 2905,
+    "drawdown_24m_médian": 0.2365797553692277,
+    "drawdown_24m_p90": 0.6642514079356685,
+    "part_drawdown_>20%": 0.5366609294320138
    },
    {
     "couleur": "red",
@@ -793,13 +793,13 @@
  "plan_sp500": {
   "période": "1990-01-31 → 2026-12-31",
   "investi_total": 814000.0,
-  "A_valeur_finale": 5413976.132895046,
-  "B_valeur_finale": 4904914.226290628,
-  "B_moins_A": -509061.9066044176,
-  "B_moins_A_pct": -0.0940273643822297,
-  "C_valeur_finale": 5406225.440403621,
-  "C_moins_A": -7750.692491425201,
-  "C_moins_A_pct": -0.0014316081750587184,
+  "A_valeur_finale": 5529225.156120178,
+  "B_valeur_finale": 5005195.368784932,
+  "B_moins_A": -524029.78733524587,
+  "B_moins_A_pct": -0.09477454300359045,
+  "C_valeur_finale": 5521309.441704211,
+  "C_moins_A": -7915.714415967464,
+  "C_moins_A_pct": -0.001431613687716382,
   "C_drawdown_max": 0.496422202284571,
   "réserve_B_finale": 193944.32189714303,
   "réserve_B_max": 193944.32189714303,
@@ -809,13 +809,13 @@
  "plan_ndx": {
   "période": "1990-01-31 → 2026-12-31",
   "investi_total": 814000.0,
-  "A_valeur_finale": 18786187.639760517,
-  "B_valeur_finale": 14438678.420268951,
-  "B_moins_A": -4347509.219491566,
-  "B_moins_A_pct": -0.23142051505384553,
-  "C_valeur_finale": 18736153.961687062,
-  "C_moins_A": -50033.67807345465,
-  "C_moins_A_pct": -0.0026633225981177455,
+  "A_valeur_finale": 19817398.44803469,
+  "B_valeur_finale": 15221411.875290819,
+  "B_moins_A": -4595986.57274387,
+  "B_moins_A_pct": -0.2319167465293437,
+  "C_valeur_finale": 19764618.176709335,
+  "C_moins_A": -52780.27132535353,
+  "C_moins_A_pct": -0.0026633299756148032,
   "C_drawdown_max": 0.799356996994519,
   "réserve_B_finale": 178911.24431975826,
   "réserve_B_max": 178911.24431975826,
@@ -825,13 +825,13 @@
  "plan_world": {
   "période": "1990-01-31 → 2026-12-31",
   "investi_total": 814000.0,
-  "A_valeur_finale": 3307478.9588885056,
-  "B_valeur_finale": 3263114.5542013333,
-  "B_moins_A": -44364.40468717227,
-  "B_moins_A_pct": -0.013413359612749032,
-  "C_valeur_finale": 3311027.9063432855,
-  "C_moins_A": 3548.9474547798745,
-  "C_moins_A_pct": 0.0010730068124069625,
+  "A_valeur_finale": 3249044.3949900367,
+  "B_valeur_finale": 3208474.126384013,
+  "B_moins_A": -40570.26860602386,
+  "B_moins_A_pct": -0.012486831102887508,
+  "C_valeur_finale": 3252530.622796696,
+  "C_moins_A": 3486.2278066594154,
+  "C_moins_A_pct": 0.0010730009759285508,
   "C_drawdown_max": 0.5235767578002921,
   "réserve_B_finale": 170324.1337825333,
   "réserve_B_max": 170324.1337825333,
@@ -840,8 +840,8 @@
  },
  "levier_ndx": {
   "Nasdaq-100 sans levier": {
-   "multiple": 231.6757560373535,
-   "cagr": 0.14133360465465583,
+   "multiple": 244.3935711703332,
+   "cagr": 0.14274438465834915,
    "drawdown_max": 0.8289721157242125,
    "pire_année": -0.418853359997274,
    "drawdown_2000_2002": 0.8132656785632214,
@@ -849,8 +849,8 @@
    "drawdown_2021_2022": 0.32856638423499207
   },
   "x2 permanent": {
-   "multiple": 581.5104810807052,
-   "cagr": 0.1671203173729181,
+   "multiple": 644.7708050709329,
+   "cagr": 0.16996451186769712,
    "drawdown_max": 0.9889851097457032,
    "pire_année": -0.7298839180840349,
    "drawdown_2000_2002": 0.9852359156745808,
@@ -858,8 +858,8 @@
    "drawdown_2021_2022": 0.6088726575028809
   },
   "x2 si tendance OK, sinon indice sans levier (illustration du filtre)": {
-   "multiple": 1176.838967925435,
-   "cagr": 0.18726677638624567,
+   "multiple": 1241.4414135648017,
+   "cagr": 0.18871252112947956,
    "drawdown_max": 0.9030375180461808,
    "pire_année": -0.5762206417988684,
    "drawdown_2000_2002": 0.8867582097623121,
@@ -867,8 +867,8 @@
    "drawdown_2021_2022": 0.3802959215277094
   },
   "x2 si tendance OK, sinon monétaire (Faber, référence)": {
-   "multiple": 623.4933321095128,
-   "cagr": 0.16909715281551896,
+   "multiple": 624.0031798515786,
+   "cagr": 0.16903540095691394,
    "drawdown_max": 0.7146494361092803,
    "pire_année": -0.4542499247942201,
    "drawdown_2000_2002": 0.5632095544982967,
@@ -876,60 +876,60 @@
    "drawdown_2021_2022": 0.23628508820241367
   },
   "indice si tendance OK, sinon monétaire (Faber classique)": {
-   "multiple": 122.74261223296894,
-   "cagr": 0.12386693046006902,
+   "multiple": 122.84298226177181,
+   "cagr": 0.12382818904018422,
    "drawdown_max": 0.3993498689575382,
    "pire_année": -0.22282139163715997,
    "drawdown_2000_2002": 0.29834925276933855,
    "drawdown_2007_2009": 0.20910104600912982,
    "drawdown_2021_2022": 0.11959361225791731
   },
-  "_part_du_temps_tendance_ok": 0.7454475382984873
+  "_part_du_temps_tendance_ok": 0.7450885978428351
  },
  "tendance_sp500": {
   "achat-conservation": {
-   "cagr": 0.09359784533361659,
+   "cagr": 0.09410241882166703,
    "drawdown_max": 0.5677538774277292,
-   "volatilité": 0.18120866534196595
+   "volatilité": 0.18126108639768895
   },
   "filtre 10 mois (monétaire hors tendance)": {
-   "cagr": 0.08201929570852196,
+   "cagr": 0.08200141400325456,
    "drawdown_max": 0.332363323120331,
-   "volatilité": 0.12890463861192905
+   "volatilité": 0.12887416500423543
   },
-  "_part_du_temps_investi": 0.7712690451405319,
-  "_allers_retours_par_an": 1.4784553110922505
+  "_part_du_temps_investi": 0.7709042754445705,
+  "_allers_retours_par_an": 1.4777799530148785
  },
  "tendance_ndx": {
   "achat-conservation": {
-   "cagr": 0.14221816918432562,
+   "cagr": 0.14360456199682736,
    "drawdown_max": 0.8289721157242126,
-   "volatilité": 0.25678271672582886
+   "volatilité": 0.25684741304721564
   },
   "filtre 10 mois (monétaire hors tendance)": {
-   "cagr": 0.12504602697249223,
+   "cagr": 0.12500739439970454,
    "drawdown_max": 0.3993498689575382,
-   "volatilité": 0.1908358850890723
+   "volatilité": 0.1907907921325457
   },
-  "_part_du_temps_investi": 0.7499763414403331,
-  "_allers_retours_par_an": 1.7169158451393878
+  "_part_du_temps_investi": 0.7496216420734014,
+  "_allers_retours_par_an": 1.7161315583398589
  },
  "tendance_world": {
   "achat-conservation": {
-   "cagr": 0.07935028621012452,
+   "cagr": 0.0788593723382176,
    "drawdown_max": 0.5906794533676618,
-   "volatilité": 0.154719599985226
+   "volatilité": 0.1547109622968947
   },
   "filtre 10 mois (monétaire hors tendance)": {
-   "cagr": 0.08135649327224859,
+   "cagr": 0.08134022998406953,
    "drawdown_max": 0.26082197126276874,
-   "volatilité": 0.10160027421916465
+   "volatilité": 0.10158128708411697
   },
-  "_part_du_temps_investi": 0.7365566258299823,
-  "_allers_retours_par_an": 1.3830710974733955
+  "_part_du_temps_investi": 0.736281200336543,
+  "_allers_retours_par_an": 1.3825295307707368
  },
  "btc_MVRV_3": {
-  "part_rouge": 0.04314720812182741,
+  "part_rouge": 0.04308342133051742,
   "sommets": {
    "2017-12-17": "red (MVRV 4.25)",
    "2021-04-14": "red (MVRV 3.38)",
@@ -950,11 +950,11 @@
    {
     "horizon": "1 an",
     "couleur": "orange",
-    "n_jours": 3395,
-    "médiane_annualisée": 0.4241541788559904,
-    "moyenne_annualisée": 1.3835390526624147,
-    "p10_annualisé": -0.5518421868011799,
-    "part_négative": 0.390279823269514
+    "n_jours": 3402,
+    "médiane_annualisée": 0.4179800683154653,
+    "moyenne_annualisée": 1.3797044910144685,
+    "p10_annualisé": -0.5518072394658886,
+    "part_négative": 0.3915343915343915
    },
    {
     "horizon": "1 an",
@@ -977,11 +977,11 @@
    {
     "horizon": "3 ans",
     "couleur": "orange",
-    "n_jours": 2665,
-    "médiane_annualisée": 0.49130295202932817,
-    "moyenne_annualisée": 0.7949608185558479,
-    "p10_annualisé": 0.20062079828306656,
-    "part_négative": 0.00150093808630394
+    "n_jours": 2672,
+    "médiane_annualisée": 0.49007718279117474,
+    "moyenne_annualisée": 0.7936843963186371,
+    "p10_annualisé": 0.19732602571610824,
+    "part_négative": 0.0014970059880239522
    },
    {
     "horizon": "3 ans",
@@ -1004,11 +1004,11 @@
    {
     "horizon": "5 ans",
     "couleur": "orange",
-    "n_jours": 2255,
-    "médiane_annualisée": 0.5968737317836692,
-    "moyenne_annualisée": 0.890852707384097,
-    "p10_annualisé": 0.1395853020846749,
-    "part_négative": 0.003547671840354767
+    "n_jours": 2262,
+    "médiane_annualisée": 0.5938225051016419,
+    "moyenne_annualisée": 0.8897277115709066,
+    "p10_annualisé": 0.1363953938148541,
+    "part_négative": 0.00618921308576481
    },
    {
     "horizon": "5 ans",
@@ -1022,7 +1022,7 @@
   ]
  },
  "btc_MVRV_3.7": {
-  "part_rouge": 0.004653130287648054,
+  "part_rouge": 0.004646251319957761,
   "sommets": {
    "2017-12-17": "red (MVRV 4.25)",
    "2021-04-14": "orange (MVRV 3.38)",
@@ -1043,11 +1043,11 @@
    {
     "horizon": "1 an",
     "couleur": "orange",
-    "n_jours": 3577,
-    "médiane_annualisée": 0.37216511519097595,
-    "moyenne_annualisée": 1.3240773212718349,
-    "p10_annualisé": -0.5534574193000936,
-    "part_négative": 0.400335476656416
+    "n_jours": 3584,
+    "médiane_annualisée": 0.37016673500342656,
+    "moyenne_annualisée": 1.3205536196516956,
+    "p10_annualisé": -0.5533050412058999,
+    "part_négative": 0.40150669642857145
    },
    {
     "horizon": "1 an",
@@ -1070,11 +1070,11 @@
    {
     "horizon": "3 ans",
     "couleur": "orange",
-    "n_jours": 2847,
-    "médiane_annualisée": 0.4441282860665827,
-    "moyenne_annualisée": 0.7689392383975353,
-    "p10_annualisé": 0.1474057391631447,
-    "part_négative": 0.002107481559536354
+    "n_jours": 2854,
+    "médiane_annualisée": 0.4424925421385535,
+    "moyenne_annualisée": 0.7677736704016929,
+    "p10_annualisé": 0.1444362601082354,
+    "part_négative": 0.002102312543798178
    },
    {
     "horizon": "3 ans",
@@ -1097,11 +1097,11 @@
    {
     "horizon": "5 ans",
     "couleur": "orange",
-    "n_jours": 2437,
-    "médiane_annualisée": 0.5732716957504982,
-    "moyenne_annualisée": 0.8662271236169403,
-    "p10_annualisé": 0.10654609615756816,
-    "part_négative": 0.004513746409519901
+    "n_jours": 2444,
+    "médiane_annualisée": 0.5724049494847829,
+    "moyenne_annualisée": 0.8652024474982807,
+    "p10_annualisé": 0.10491239389835272,
+    "part_négative": 0.006955810147299509
    },
    {
     "horizon": "5 ans",
